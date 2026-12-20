@@ -42,6 +42,13 @@
         <span id="infoJumlahMenu" class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">4 Menu</span>
       </div>
 
+      <!-- Filter Kategori -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" data-kategori="Semua" class="btn-filter px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-indigo-600 text-white shadow-sm transition">Semua</button>
+        <button type="button" data-kategori="Makanan" class="btn-filter px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition">Makanan</button>
+        <button type="button" data-kategori="Minuman" class="btn-filter px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition">Minuman</button>
+      </div>
+
       <div id="wadahMenu" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
     </section>
 
@@ -60,7 +67,15 @@
       <div id="wadahKeranjang" class="space-y-2.5 text-xs min-h-[100px]"></div>
 
       <div class="border-t border-slate-200 pt-3 space-y-2 text-sm">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between text-xs text-slate-600">
+          <span>Subtotal</span>
+          <span id="teksSubtotal" class="font-bold text-slate-800">Rp0</span>
+        </div>
+        <div class="flex items-center justify-between text-xs text-emerald-700">
+          <span>Diskon 10% (Min. Rp25.000)</span>
+          <span id="teksDiskon" class="font-bold">Rp0</span>
+        </div>
+        <div class="flex items-center justify-between border-t border-slate-100 pt-2">
           <span class="font-bold text-slate-700">Total Belanja</span>
           <span id="teksTotal" class="text-lg font-extrabold text-indigo-700">Rp0</span>
         </div>
