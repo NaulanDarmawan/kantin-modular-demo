@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog &amp; Kasir Mini Kantin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-sky-700 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-5 py-5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center text-lg font-extrabold shadow-sm">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div>
+          <h1 class="text-xl md:text-2xl font-extrabold leading-tight">Katalog &amp; Kasir Mini Kantin</h1>
+          <p class="text-xs text-indigo-100">Latihan Modularitas JavaScript dan Kolaborasi GitHub</p>
+        </div>
+      </div>
+      <span class="px-3.5 py-1.5 rounded-full bg-white/15 border border-white/20 text-xs font-bold">
+        <i class="fa-solid fa-code mr-1.5 text-amber-300"></i>Versi Awal (1 File app.js)
+      </span>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="max-w-6xl mx-auto w-full px-5 py-7 grid grid-cols-1 lg:grid-cols-12 gap-6 flex-1 items-start">
+    <!-- Daftar Menu -->
+    <section class="lg:col-span-8 space-y-4">
+      <div class="bg-white rounded-3xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base font-extrabold text-slate-900">Daftar Menu Kantin</h2>
+          <p class="text-xs text-slate-500">Pilih menu untuk dimasukkan ke keranjang belanja</p>
+        </div>
+        <span id="infoJumlahMenu" class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">4 Menu</span>
+      </div>
+
+      <div id="wadahMenu" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- Keranjang -->
+    <aside class="lg:col-span-4 bg-white rounded-3xl border-2 border-indigo-200 p-5 shadow-sm space-y-4 sticky top-5">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <h2 class="text-base font-extrabold text-slate-900">
+          <i class="fa-solid fa-basket-shopping text-indigo-600 mr-1.5"></i>Keranjang Belanja
+        </h2>
+        <button id="btnKosongkan" type="button"
+                class="text-xs font-bold text-rose-600 hover:text-rose-700 transition">
+          Kosongkan
+        </button>
+      </div>
+
+      <div id="wadahKeranjang" class="space-y-2.5 text-xs min-h-[100px]"></div>
+
+      <div class="border-t border-slate-200 pt-3 space-y-2 text-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-bold text-slate-700">Total Belanja</span>
+          <span id="teksTotal" class="text-lg font-extrabold text-indigo-700">Rp0</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-4 px-5 text-center text-xs text-slate-500">
+    Katalog &amp; Kasir Mini Kantin - Proyek Latihan Kelas Shofi (Desember 2026)
+  </footer>
+
+  <!-- Kode awal masih menumpuk di satu file app.js -->
+  <script src="app.js"></script>
+</body>
+</html>
